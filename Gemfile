@@ -18,7 +18,7 @@ gem "stimulus-rails"
 gem "thruster", require: false
 gem "turbo-rails"
 gem "tzinfo-data", platforms: %i[windows jruby]
-gem "vite_rails", "~> 3.0"
+gem "vite_rails", "~> 3.11"
 
 group :development, :test do
   gem "amazing_print"
